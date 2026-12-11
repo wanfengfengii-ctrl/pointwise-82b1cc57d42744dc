@@ -15,3 +15,11 @@ credentials.json
 *token*.json
 *.pem
 *.key
+
+# 册库本地数据目录与演示产物
+/data/
+catalog-demo/
+*.db
+*.db-wal
+*.db-shm
+*.marker
